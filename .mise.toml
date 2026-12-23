@@ -1,5 +1,8 @@
+[settings]
+# Take the Go version from go.mod so it follows Dependabot bumps.
+idiomatic_version_file_enable_tools = ["go"]
+
 [tools]
-go = "1.26"
 "go:github.com/daixiang0/gci" = "latest"
 golangci-lint = "2.10"
 goreleaser = "2.14"
